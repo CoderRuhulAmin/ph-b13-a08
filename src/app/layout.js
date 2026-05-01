@@ -1,0 +1,41 @@
+import { Montserrat, Poppins } from "next/font/google";
+import "./globals.css";
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+
+
+const poppins = Poppins({
+	variable: "--font-poppins",
+	subsets: ["latin"],
+	weight: ["400", "500", "600", "700", "800", "900"]
+});
+
+export const montserrat = Montserrat({
+	variable: "--font-montserrat",
+	subsets: ["latin"],
+	weight: ["400", "500", "600", "700", "800", "900"]
+});
+
+export const metadata = {
+	title: "QurbaniHat – Livestock Booking Platform",
+	description: "One of the Best QurbaniHat in Bangladesh",
+};
+
+export default function RootLayout({ children }) {
+	return (
+		<html
+			lang="en"
+			className={`h-full antialiased`}
+		>
+			<body className={`${poppins.className} min-h-full flex flex-col`}>
+
+				<Header />
+
+				{children}
+
+				<Footer />
+
+			</body>
+		</html>
+	);
+}
