@@ -12,7 +12,7 @@ export default async function Home() {
 	return (
 		<main className='bg-base-200'>
 
-			<div className="hero min-h-screen">
+			<div className="hero bg-base-100 py-10">
 				<div className="hero-content flex-col lg:flex-row-reverse">
 					<Image
 						src="https://plus.unsplash.com/premium_photo-1664297584153-1e4382c9eb59"

@@ -1,9 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
-import { CiBookmark, CiShare2 } from 'react-icons/ci';
-import { FaEye } from 'react-icons/fa';
-import { IoIosStar } from 'react-icons/io';
 
 const AnimalCard = ({ animal }) => {
     return (
